@@ -1,1 +1,1 @@
-Latest Version: 2026.12.0
+Latest Version: 2026.12.2
